@@ -76,13 +76,15 @@
       "conceptArt": "Assets/Art/ConceptArt/SlibibiV2.png",
       "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view.jpg",
       "itemSheets": [
-        { "name": "Kusarigama", "file": "Assets/Art/Turnarounds3D/Slibibi_item_kusarigama.jpg" }
+        { "name": "Kusarigama", "file": "Assets/Art/Turnarounds3D/Slibibi_item_kusarigama.jpg" },
+        { "name": "Chapéu Kasa (pendente cota)", "file": "Assets/Art/Turnarounds3D/Slibibi_item_kasa_hat.jpg" },
+        { "name": "Capuz / Cachecol Vermelho (pendente cota)", "file": "Assets/Art/Turnarounds3D/Slibibi_item_red_scarf.jpg" }
       ],
       "keyLandmarks": {
-        "front": ["vibrant orange frog skin with cobalt-blue and black spots", "conical straw kasa hat", "red ninja scarf", "navy gi over chainmail", "webbed frog hands/feet"],
-        "back": ["kasa hat rear brim", "red scarf knot and tail", "navy gi back"],
-        "right": ["wide frog head under kasa", "flowing red scarf tail", "agile stance with flat feet at Y=0"],
-        "left": ["symmetric agile profile", "spot pattern"]
+        "front": ["vibrant orange frog skin with cobalt-blue and black spots", "navy gi over chainmail (NO kasa, NO red scarf)", "segmented dark-brown thigh armor plates (kusazuri) hanging OVER the gi hem and strapped to outer thighs", "webbed frog hands/feet"],
+        "back": ["bare spotted frog head", "navy gi back", "segmented thigh armor plates clearly visible on outer hips/thighs"],
+        "right": ["wide frog head", "visible thigh armor plate over outer thigh", "flat feet at Y=0"],
+        "left": ["symmetric agile profile", "visible thigh armor plate over outer thigh"]
       }
     },
     {
