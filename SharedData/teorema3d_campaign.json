@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "campaign": "Livro 1 — Crônicas do Teorema (Teorema 3D)",
+  "stages": [
+    {
+      "number": "1",
+      "name": "O Desastre no Promenado",
+      "status": "milestone_1_vertical_slice",
+      "areas": ["1A. Praça Solar", "1B. Mercado Populis", "1C. Tenda do Circo Inkyr", "1D. Cais do Teorema"],
+      "storyArc": "Soldados Escamas Dracônicas tentam prender Bendigo e Slibibi pelo roubo de R4 durante a apresentação de Grace. O caos atravessa a capital até o cais, onde o grupo abate o comandante e foge no Teorema sem Arannis e Kellen.",
+      "enemies": ["Escamas Dracônicas (Humanos)", "Escama Draconato (Elite)", "Kobolds Servos", "Cães de Guarda"],
+      "boss": "Comandante Garra de Czar",
+      "secrets": null
+    },
+    {
+      "number": "2",
+      "name": "Mares Vorazes & Porto Sartori",
+      "status": "planned",
+      "areas": ["2A. Convés do Teorema (Tempestade)", "2B. Docas Piratas", "2C. Mercado Pirata", "2D. Arena Secreta de Sartori"],
+      "storyArc": "Atravessando mares vorazes até Porto Sartori (liderado por Ariana Vespertus), o bando reabastece no Mercado Pirata e encara a provação da arena secreta.",
+      "enemies": ["Sahuagin", "Piratas Rivais", "Mephits Marinhos", "Gladiadores Bugursos"],
+      "boss": "Campeão da Arena de Ariana Vespertus",
+      "secrets": null
+    },
+    {
+      "number": "3",
+      "name": "A Desolação de Sune",
+      "status": "planned",
+      "areas": ["3A. Árvores Petrificadas", "3B. Ruínas dos Natogigas", "3C. Acampamento Kobold", "3D. Cratera dos Ossos"],
+      "storyArc": "No deserto amaldiçoado onde feridas não cicatrizam e os mortos retornam toda noite, os Desbravadores enfrentam hordas de mortos-vivos e kobolds em meio à fúria cega de um gigante zumbi.",
+      "enemies": ["Esqueletos de Sune", "Zumbis de Cinza", "Kobolds Fanáticos", "Wights dos Natogigas"],
+      "boss": "Gigante Zumbi com Kobolds (friendly-fire: ataca jogadores e inimigos!)",
+      "secrets": null
+    },
+    {
+      "number": "4",
+      "name": "Túneis Anões & O Lar da Ravena",
+      "status": "planned",
+      "areas": ["4A. Cavernas Escuras (Chefe Secreto!)", "4B. Passagem Anã", "4C. Hall Anão", "4D. Lar da Ravena (Rio de Ácido & Tesouro)"],
+      "storyArc": "Adentrando as antigas galerias anãs sob as montanhas, o grupo cruza relíquias encantadas até o covil ácido da jovem dragão negro Ravena e seu culto de kobolds.",
+      "enemies": ["Anões Zumbis", "Insetos Gigantes", "Kobolds", "Armaduras Encantadas"],
+      "boss": "Ravena (Dragão Negro Jovem c/ Coroa Obsidiana)",
+      "secrets": "4A: Chefe secreto Olhos de Lince (Tabaxi Tigre Tibetano Branco) dropa Gema Coração de Dragão e Colar dos Sonhos (habilita Fase 4.5). 4D: Coroa Obsidiana pode transformar R4 em R4 Tychaelos."
+    },
+    {
+      "number": "4.5",
+      "isSecretStage": true,
+      "name": "FASE SECRETA — O Plano dos Sonhos",
+      "status": "planned",
+      "areas": ["4.5A. Véu Onírico", "4.5B. Escadas Impossíveis", "4.5C. Galeria das Pupilas", "4.5D. Santuário do Olho Gigante"],
+      "storyArc": "Ativada pelo Colar dos Sonhos (drop do Olhos de Lince), transporta os heróis a um pesadelo surreal governado por um Beholder colossal.",
+      "enemies": ["Gazers", "Tentáculos Oculares", "Sombras Oníricas"],
+      "boss": "Beholder Gigantesco (Hard Battle — foco em destruir os múltiplos olhos!)",
+      "secrets": "Exige derrotar Olhos de Lince na Área 4A."
+    },
+    {
+      "number": "5",
+      "name": "Rumo à Salsugot",
+      "status": "planned",
+      "areas": ["5A. Florestas", "5B. Acampamento", "5C. Floresta Mais Destruída", "5D. Portões de Salsugot"],
+      "storyArc": "Deixando as montanhas para trás, os Quebra-Ossos cruzam estradas devastadas tomadas por salteadores e cultistas até alcançarem os portões da vila mineradora.",
+      "enemies": ["Bandidos Comuns", "Cultistas", "Kobolds"],
+      "boss": "Líder Cultista",
+      "secrets": null
+    },
+    {
+      "number": "6",
+      "name": "Corrupção em Salsugot",
+      "status": "planned",
+      "areas": ["6A. Portões Internos de Salsugot", "6B. Taverna do Descanso Oportuno", "6C. Beco dos Esporos", "6D. Praça da Prefeitura"],
+      "storyArc": "Na vila mineradora que sofre sob a Maldição de Salsugot, uma briga na Taverna do Descanso Oportuno revela os desvios e o acobertamento dos esporos pelo prefeito corrupto.",
+      "enemies": ["Capangas de Castro Olivar", "Servos de Esporos (Myconids)", "Escamas Dracônicas Locais", "Mímicos de Cofre"],
+      "boss": "Castro Olivar (Prefeito Corrupto & Esporos)",
+      "secrets": null
+    },
+    {
+      "number": "7",
+      "name": "O Festival & Exploração das Minas",
+      "status": "planned",
+      "areas": ["7A. Avenidas do Festival", "7B. Palanque Imperial", "7C. Elevador da Mina", "7D. Poços de Refino Ácido", "7E. Câmara do Capataz"],
+      "storyArc": "A fase mais longa da campanha: aproveitando o festival com a presença do Czar, o bando se infiltra pelo elevador das minas de Ouro e Synchristal para encarar o cruel capataz do 1º andar.",
+      "enemies": ["Escamas Dracônicas (Humanos & Draconatos)", "Kobolds Mineiros", "Oozes Ácidos", "Goblins Vigias"],
+      "boss": "Kragstar (Draconato Verde Ácido)",
+      "secrets": "Fase estendida com 5 áreas contínuas!"
+    },
+    {
+      "number": "8",
+      "name": "Profundezas de Synchristal",
+      "status": "planned",
+      "areas": ["8A. Cavernas de Synchristal (Passagem Secreta!)", "8B. Fornalha dos Guardiões (Lutero & Elisa)", "8C. Câmara da Maldição (Esporos)", "8D. Comportas do Rio do Triunfo"],
+      "storyArc": "Nas entranhas bioluminescentes das minas, o grupo enfrenta a maldição fúngica e os Guardiões até detonar as comportas do rio subterrâneo para alagar tudo.",
+      "enemies": ["Servos de Esporos", "Myconids", "Criaturas de Synchristal", "Horda de Desmortos"],
+      "boss": "Aethena e sua Horda de Desmortos",
+      "secrets": "8A: Passagem secreta leva à Criatura Extraplanar Fúngica. Vencê-la habilita a batalha contra Pilar no Episódio 9B!"
+    },
+    {
+      "number": "9",
+      "name": "Inundação & Invasão ao Paço",
+      "status": "planned",
+      "areas": ["9A. Ruas Alagadas de Salsugot", "9B. Círculo de Teletransporte (Batalha vs. Pilar!)", "9C. Salão das Castas (Paço Imperial)", "9D. Masmorras do Paço (Resgate!)"],
+      "storyArc": "Com Salsugot sob as águas do Rio do Triunfo, os heróis escapam pelo círculo de teletransporte direto para o coração do Paço Imperial do Promenado para libertar Arannis e Kellen.",
+      "enemies": ["Escamas Dracônicas de Elite", "Escudos Áureos de Wargon", "Elementais da Água", "Guarda Real"],
+      "boss": "Pilar (Draconato de Escamas Negras — condicional a 8A) / Guarda Real",
+      "secrets": "A luta contra Pilar em 9B ocorre caso o grupo tenha vencido a Criatura Extraplanar Fúngica em 8A."
+    },
+    {
+      "number": "10",
+      "name": "Fuga Explosiva do Promenado",
+      "status": "planned",
+      "areas": ["10A. Corredores e Masmorras (Rota Secreta do Czar!)", "10B. Jardins da Taça (Castelo em Chamas!)", "10C. Porto em Alerta Máximo", "10D. Convés do Teorema em Fuga"],
+      "storyArc": "Com o Paço Imperial em chamas pelos explosivos de Kellen, os heróis correm até o porto para zarpar — mas, ao pisar no convés do Teorema, a Capitã Arannis revela-se amaldiçoada!",
+      "enemies": ["Legião Imperial Completa", "Escamas Dracônicas", "Escudos Áureos", "Draconatos Arcanos", "Drakes Alados"],
+      "boss": "Capitã Arannis \"Lua Nova\" (Amaldiçoada no Convés do Teorema!)",
+      "secrets": "10A: Andar na direção contrária à seta indicada leva diretamente ao Salão do Trono para o confronto secreto contra O CZAR!"
+    }
+  ]
+}

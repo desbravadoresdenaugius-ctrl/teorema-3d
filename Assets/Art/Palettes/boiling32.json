@@ -1,0 +1,83 @@
+{
+  "name": "Boiling-32",
+  "description": "Paleta unificada de 32 cores em Cartoon Pixel Art / Hi-bit inspirada em The Owl House + DB32 para Desbravadores de Naugius - Crônicas do Teorema.",
+  "colors": {
+    "ink_outline": "#160D21",
+    "deep_plum": "#241638",
+    "twilight_purple": "#392354",
+    "coven_violet": "#523573",
+
+    "bark_shadow": "#2E2429",
+    "weathered_bone": "#7A635A",
+    "titan_ivory": "#C9B5A0",
+    "parchment_cream": "#F6ECD9",
+
+    "crimson_shadow": "#5C1829",
+    "boiling_red": "#9E243B",
+    "titan_coral": "#D9415A",
+    "petal_pink": "#FF7A8A",
+
+    "deep_teal": "#0E4D5C",
+    "arcane_teal": "#198794",
+    "glyph_cyan": "#38CFC8",
+    "spell_glow": "#A6FFF4",
+
+    "bronze": "#7A3B10",
+    "amber": "#C96A1B",
+    "alchemist_gold": "#F2A922",
+    "sunburst": "#FFE875",
+
+    "swamp_dark": "#1A3D2B",
+    "bramble_green": "#2F7045",
+    "potion_lime": "#5CB85C",
+    "acid_spark": "#A8F07A",
+
+    "slate_armor": "#2B3A55",
+    "steel_blue": "#546E94",
+    "silver_mist": "#8FA8CC",
+    "moonlight": "#D9E6F7",
+
+    "umber_skin": "#5E3023",
+    "warm_sienna": "#9E5A3C",
+    "honey_tan": "#D9936A",
+    "peach_light": "#F7C6A3"
+  },
+  "player_swap_palettes": {
+    "grace": [
+      { "id": "p1", "name": "Trupe Inkyr (Original)", "primary": ["crimson_shadow", "boiling_red", "titan_coral"], "secondary": ["deep_plum", "twilight_purple", "coven_violet"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] },
+      { "id": "p2", "name": "Acrobata do Teorema", "primary": ["deep_teal", "arcane_teal", "glyph_cyan"], "secondary": ["slate_armor", "steel_blue", "silver_mist"], "accent": ["boiling_red", "titan_coral", "petal_pink"], "magic": ["alchemist_gold", "sunburst", "parchment_cream"] },
+      { "id": "p3", "name": "Estrela de Sartori", "primary": ["bronze", "amber", "alchemist_gold"], "secondary": ["crimson_shadow", "boiling_red", "titan_coral"], "accent": ["arcane_teal", "glyph_cyan", "spell_glow"], "magic": ["titan_coral", "petal_pink", "sunburst"] },
+      { "id": "p4", "name": "Brilho de Salsugot", "primary": ["swamp_dark", "bramble_green", "potion_lime"], "secondary": ["deep_plum", "twilight_purple", "coven_violet"], "accent": ["alchemist_gold", "sunburst", "petal_pink"], "magic": ["potion_lime", "acid_spark", "spell_glow"] }
+    ],
+    "cedrico": [
+      { "id": "p1", "name": "Cordexário (Original)", "primary": ["deep_plum", "twilight_purple", "coven_violet"], "secondary": ["slate_armor", "steel_blue", "silver_mist"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] },
+      { "id": "p2", "name": "Synchristal Vivo", "primary": ["deep_teal", "arcane_teal", "glyph_cyan"], "secondary": ["deep_plum", "twilight_purple", "coven_violet"], "accent": ["alchemist_gold", "sunburst", "parchment_cream"], "magic": ["glyph_cyan", "spell_glow", "moonlight"] },
+      { "id": "p3", "name": "Casa Galeanor", "primary": ["crimson_shadow", "boiling_red", "titan_coral"], "secondary": ["bark_shadow", "weathered_bone", "titan_ivory"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["titan_coral", "petal_pink", "sunburst"] },
+      { "id": "p4", "name": "Conselho de Mxzptl", "primary": ["swamp_dark", "bramble_green", "potion_lime"], "secondary": ["slate_armor", "steel_blue", "moonlight"], "accent": ["alchemist_gold", "sunburst", "acid_spark"], "magic": ["potion_lime", "acid_spark", "spell_glow"] }
+    ],
+    "barbarof": [
+      { "id": "p1", "name": "Capa de Urso (Original)", "primary": ["bark_shadow", "weathered_bone", "titan_ivory"], "secondary": ["crimson_shadow", "boiling_red", "titan_coral"], "accent": ["bronze", "amber", "alchemist_gold"], "magic": ["boiling_red", "titan_coral", "sunburst"] },
+      { "id": "p2", "name": "Areias de Sune", "primary": ["bronze", "amber", "alchemist_gold"], "secondary": ["slate_armor", "steel_blue", "silver_mist"], "accent": ["weathered_bone", "titan_ivory", "parchment_cream"], "magic": ["alchemist_gold", "sunburst", "parchment_cream"] },
+      { "id": "p3", "name": "Fúria de Ichimalia", "primary": ["crimson_shadow", "boiling_red", "titan_coral"], "secondary": ["deep_plum", "twilight_purple", "coven_violet"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["titan_coral", "petal_pink", "sunburst"] },
+      { "id": "p4", "name": "Urso de Innya", "primary": ["slate_armor", "steel_blue", "moonlight"], "secondary": ["deep_teal", "arcane_teal", "glyph_cyan"], "accent": ["titan_ivory", "parchment_cream", "spell_glow"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] }
+    ],
+    "bendigo": [
+      { "id": "p1", "name": "Quebra-Ossos (Original)", "primary": ["deep_plum", "twilight_purple", "coven_violet"], "secondary": ["crimson_shadow", "boiling_red", "titan_coral"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] },
+      { "id": "p2", "name": "Corsário de Sartori", "primary": ["slate_armor", "steel_blue", "silver_mist"], "secondary": ["bronze", "amber", "alchemist_gold"], "accent": ["boiling_red", "titan_coral", "petal_pink"], "magic": ["glyph_cyan", "spell_glow", "moonlight"] },
+      { "id": "p3", "name": "Eco Carmesim", "primary": ["crimson_shadow", "boiling_red", "titan_coral"], "secondary": ["deep_plum", "twilight_purple", "coven_violet"], "accent": ["alchemist_gold", "sunburst", "parchment_cream"], "magic": ["titan_coral", "petal_pink", "sunburst"] },
+      { "id": "p4", "name": "Bucaneiro do Brejo", "primary": ["swamp_dark", "bramble_green", "potion_lime"], "secondary": ["bark_shadow", "bronze", "amber"], "accent": ["alchemist_gold", "sunburst", "acid_spark"], "magic": ["potion_lime", "acid_spark", "spell_glow"] }
+    ],
+    "slibibi": [
+      { "id": "p1", "name": "Grung de Innya (Original)", "primary": ["deep_plum", "twilight_purple", "coven_violet"], "secondary": ["bronze", "amber", "alchemist_gold"], "accent": ["swamp_dark", "potion_lime", "acid_spark"], "magic": ["bramble_green", "potion_lime", "acid_spark"] },
+      { "id": "p2", "name": "Sombra Marinha", "primary": ["slate_armor", "deep_teal", "arcane_teal"], "secondary": ["crimson_shadow", "titan_coral", "petal_pink"], "accent": ["glyph_cyan", "spell_glow", "moonlight"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] },
+      { "id": "p3", "name": "Ninja Escarlate", "primary": ["crimson_shadow", "boiling_red", "titan_coral"], "secondary": ["bark_shadow", "weathered_bone", "titan_ivory"], "accent": ["alchemist_gold", "sunburst", "petal_pink"], "magic": ["boiling_red", "titan_coral", "sunburst"] },
+      { "id": "p4", "name": "Druida dos Esporos", "primary": ["swamp_dark", "bramble_green", "potion_lime"], "secondary": ["deep_plum", "coven_violet", "petal_pink"], "accent": ["acid_spark", "sunburst", "spell_glow"], "magic": ["potion_lime", "acid_spark", "sunburst"] }
+    ],
+    "r4": [
+      { "id": "p1", "name": "Forjado de Pietros (Original)", "primary": ["slate_armor", "steel_blue", "silver_mist"], "secondary": ["umber_skin", "bronze", "amber"], "accent": ["amber", "alchemist_gold", "sunburst"], "magic": ["alchemist_gold", "sunburst", "parchment_cream"] },
+      { "id": "p2", "name": "Relíquia de Drumfar", "primary": ["bark_shadow", "bronze", "alchemist_gold"], "secondary": ["crimson_shadow", "boiling_red", "titan_coral"], "accent": ["glyph_cyan", "spell_glow", "sunburst"], "magic": ["arcane_teal", "glyph_cyan", "spell_glow"] },
+      { "id": "p3", "name": "Guardião de Ferrum", "primary": ["deep_plum", "twilight_purple", "coven_violet"], "secondary": ["slate_armor", "steel_blue", "moonlight"], "accent": ["alchemist_gold", "sunburst", "petal_pink"], "magic": ["coven_violet", "petal_pink", "spell_glow"] },
+      { "id": "p4", "name": "Bastião da Floresta", "primary": ["swamp_dark", "bramble_green", "potion_lime"], "secondary": ["umber_skin", "bronze", "titan_ivory"], "accent": ["alchemist_gold", "sunburst", "acid_spark"], "magic": ["potion_lime", "acid_spark", "sunburst"] }
+    ]
+  }
+}

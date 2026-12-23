@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "1.0.0",
+  "stageNumber": "1",
+  "stageId": "stage01_promenado",
+  "name": "O Desastre no Promenado",
+  "laneHalfDepth": 6.5,
+  "areas": [
+    {
+      "id": "1A",
+      "name": "Praça Solar",
+      "startX": -12,
+      "endX": 14,
+      "lockTriggerX": 2,
+      "groundColor": "#d9b98b",
+      "accentColor": "#2e6ca4",
+      "skyTop": "#3b82d6",
+      "skyBottom": "#f4d4a5",
+      "props": [
+        { "kind": "barrel", "x": -6, "z": -4.2, "loot": "heal_small" },
+        { "kind": "crate", "x": 4, "z": 4.5, "loot": "special_orb" },
+        { "kind": "pillar", "x": -2, "z": -5.6, "destructible": false },
+        { "kind": "pillar", "x": 9, "z": -5.6, "destructible": false }
+      ],
+      "waves": [
+        {
+          "enemies": [
+            { "archetype": "escama_draconica", "offsetX": 8, "z": -1.5 },
+            { "archetype": "escama_draconica", "offsetX": 10, "z": 2.2 },
+            { "archetype": "kobold_servo", "offsetX": 11, "z": 0.2 }
+          ]
+        },
+        {
+          "enemies": [
+            { "archetype": "cao_guarda", "offsetX": -9, "z": 1.0 },
+            { "archetype": "escama_draconica", "offsetX": 9, "z": -2.6 },
+            { "archetype": "kobold_servo", "offsetX": 10, "z": 2.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1B",
+      "name": "Mercado Populis",
+      "startX": 14,
+      "endX": 42,
+      "lockTriggerX": 26,
+      "groundColor": "#c9a074",
+      "accentColor": "#c94b3b",
+      "skyTop": "#4b89cf",
+      "skyBottom": "#f5c48c",
+      "props": [
+        { "kind": "stall", "x": 20, "z": -5.1, "destructible": false },
+        { "kind": "stall", "x": 32, "z": -5.1, "destructible": false },
+        { "kind": "barrel", "x": 23, "z": 3.8, "loot": "heal_small" },
+        { "kind": "crate", "x": 35, "z": -2.4, "loot": "special_orb" }
+      ],
+      "waves": [
+        {
+          "enemies": [
+            { "archetype": "escama_draconica", "offsetX": 8, "z": -2.0 },
+            { "archetype": "kobold_servo", "offsetX": 9, "z": 2.0 },
+            { "archetype": "cao_guarda", "offsetX": -10, "z": -1.5 }
+          ]
+        },
+        {
+          "enemies": [
+            { "archetype": "escama_draconato_elite", "offsetX": 10, "z": 0.0 },
+            { "archetype": "escama_draconica", "offsetX": -9, "z": 2.4 },
+            { "archetype": "kobold_servo", "offsetX": 9, "z": -3.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1C",
+      "name": "Tenda do Circo Inkyr",
+      "startX": 42,
+      "endX": 70,
+      "lockTriggerX": 54,
+      "groundColor": "#a85647",
+      "accentColor": "#f4c542",
+      "skyTop": "#5c3f87",
+      "skyBottom": "#e8986b",
+      "props": [
+        { "kind": "tent_arch", "x": 50, "z": -5.2, "destructible": false },
+        { "kind": "tent_arch", "x": 62, "z": -5.2, "destructible": false },
+        { "kind": "barrel", "x": 48, "z": 4.2, "loot": "heal_medium" },
+        { "kind": "crate", "x": 60, "z": 3.8, "loot": "special_orb" }
+      ],
+      "waves": [
+        {
+          "enemies": [
+            { "archetype": "cao_guarda", "offsetX": 9, "z": -2.2 },
+            { "archetype": "cao_guarda", "offsetX": 9, "z": 2.4 },
+            { "archetype": "kobold_servo", "offsetX": -9, "z": 0.0 },
+            { "archetype": "escama_draconica", "offsetX": 10, "z": 0.2 }
+          ]
+        },
+        {
+          "enemies": [
+            { "archetype": "escama_draconato_elite", "offsetX": 10, "z": -1.8 },
+            { "archetype": "escama_draconato_elite", "offsetX": -9, "z": 1.8 },
+            { "archetype": "kobold_servo", "offsetX": 8, "z": 3.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1D",
+      "name": "Cais do Teorema",
+      "startX": 70,
+      "endX": 102,
+      "lockTriggerX": 82,
+      "groundColor": "#8c6d53",
+      "accentColor": "#28a9c4",
+      "skyTop": "#244775",
+      "skyBottom": "#f29d63",
+      "isBossArea": true,
+      "props": [
+        { "kind": "barrel", "x": 76, "z": 4.4, "loot": "heal_medium" },
+        { "kind": "crate", "x": 92, "z": -4.2, "loot": "special_orb" },
+        { "kind": "teorema_ship", "x": 98, "z": -11.5, "destructible": false }
+      ],
+      "waves": [
+        {
+          "enemies": [
+            { "archetype": "garra_de_czar", "offsetX": 11, "z": 0.0 },
+            { "archetype": "escama_draconica", "offsetX": 9, "z": -3.2 },
+            { "archetype": "kobold_servo", "offsetX": 9, "z": 3.2 }
+          ]
+        }
+      ]
+    }
+  ],
+  "enemyArchetypes": {
+    "escama_draconica": {
+      "name": "Escama Dracônica",
+      "hp": 62,
+      "atk": 11,
+      "speed": 3.4,
+      "heightMeters": 1.8,
+      "radiusMeters": 0.45,
+      "reachMeters": 1.75,
+      "attackCooldown": 1.6,
+      "telegraphSec": 0.42,
+      "isBoss": false,
+      "palette": { "primary": "#3c4b5c", "secondary": "#8b2f2f", "accent": "#e0a943", "skin": "#d6b092" },
+      "tripo": {
+        "glbPath": "models/escama_draconica.glb",
+        "tripoPrompt": "Stylized cel-shaded fantasy imperial guard soldier in dark slate armor with crimson cape and bronze dragon-scale pauldrons, short spear and round shield, A-pose, game-ready 3D enemy character"
+      }
+    },
+    "kobold_servo": {
+      "name": "Kobold Servo",
+      "hp": 38,
+      "atk": 8,
+      "speed": 4.3,
+      "heightMeters": 1.18,
+      "radiusMeters": 0.34,
+      "reachMeters": 1.4,
+      "attackCooldown": 1.35,
+      "telegraphSec": 0.34,
+      "isBoss": false,
+      "palette": { "primary": "#b85c35", "secondary": "#5c3b28", "accent": "#f5d76e", "skin": "#c96a3a" }
+    },
+    "cao_guarda": {
+      "name": "Cão de Guarda",
+      "hp": 46,
+      "atk": 10,
+      "speed": 5.1,
+      "heightMeters": 0.95,
+      "radiusMeters": 0.42,
+      "reachMeters": 1.55,
+      "attackCooldown": 1.5,
+      "telegraphSec": 0.38,
+      "isBoss": false,
+      "palette": { "primary": "#4a3c36", "secondary": "#8f2c2c", "accent": "#f0c850", "skin": "#5c4a42" }
+    },
+    "escama_draconato_elite": {
+      "name": "Escama Draconato (Elite)",
+      "hp": 110,
+      "atk": 16,
+      "speed": 3.1,
+      "heightMeters": 2.08,
+      "radiusMeters": 0.56,
+      "reachMeters": 2.2,
+      "attackCooldown": 1.9,
+      "telegraphSec": 0.52,
+      "isBoss": false,
+      "palette": { "primary": "#2e5c4a", "secondary": "#7d2222", "accent": "#f2b84b", "skin": "#3c7a5f" }
+    },
+    "garra_de_czar": {
+      "name": "Comandante Garra de Czar",
+      "hp": 360,
+      "atk": 22,
+      "speed": 3.7,
+      "heightMeters": 2.52,
+      "radiusMeters": 0.72,
+      "reachMeters": 2.85,
+      "attackCooldown": 1.65,
+      "telegraphSec": 0.62,
+      "isBoss": true,
+      "phase2HpRatio": 0.5,
+      "palette": { "primary": "#1f2b3a", "secondary": "#9e1c24", "accent": "#ffbe3b", "skin": "#2b4e43" }
+    }
+  }
+}
