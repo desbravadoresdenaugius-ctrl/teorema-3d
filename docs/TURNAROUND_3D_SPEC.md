@@ -21,11 +21,11 @@ Este documento define o padrão técnico oficial para criação das **pranchas d
 | Herói | Raça / Classe | Altura (`Y`) | Raio Colisão | Porte / Proporção (Cabeças) |
 | :--- | :--- | :---: | :---: | :--- |
 | **Slibibi** | Grung — Ninja | `1.24 m` | `0.36 m` | ~4.5 cabeças (compacto, cabeça larga de rã, membros ágeis) |
-| *Grace (Ref.)* | *Humana — Barda* | *`1.72 m`* | *`0.42 m`* | *~6.5 cabeças (esguia, atlética)* |
-| **Cédrico** | Humano — Mago | `1.82 m` | `0.45 m` | ~7.0 cabeças (longilíneo, ombros médios) |
-| **R4-ID3N** | Forjado — Clérigo | `1.88 m` | `0.52 m` | ~6.5 cabeças (tronco robusto mecânico, ombros largos) |
-| **Bendigo** | Bugurso — Guerreiro | `2.08 m` | `0.58 m` | ~6.0 cabeças (tronco largo, braços longos de bugbear) |
-| **Barbarof** | Orcquídeo — Bárbaro | `2.15 m` | `0.62 m` | ~6.5 cabeças (massivo, tórax em V muito largo) |
+| *Grace (Ref.)* | *Humana — Barda* | *`1.68 m`* | *`0.42 m`* | *~6.5 cabeças (esguia, atlética)* |
+| **Cédrico** | Humano — Mago | `1.72 m` | `0.44 m` | ~7.0 cabeças (longilíneo, ombros médios) |
+| **R4-ID3N** | Forjado — Clérigo | `1.82 m` | `0.52 m` | ~6.5 cabeças (tronco robusto mecânico, ombros largos) |
+| **Bendigo** | Bugurso — Guerreiro | `2.10 m` | `0.60 m` | ~6.0 cabeças (claramente maior; tronco largo, braços longos de bugbear) |
+| **Barbarof** | Orcquídeo — Bárbaro | `2.20 m` | `0.64 m` | ~6.5 cabeças (colossal, tórax em V muito largo) |
 
 ---
 

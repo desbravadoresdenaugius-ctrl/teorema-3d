@@ -24,7 +24,7 @@
       "weapon": "Rapieira, Adagas de Arremesso & Alaúde Bárdico",
       "motivation": "Âncora emocional do grupo; quer voltar para sua família no Promenado.",
       "defenseType": "dodge_roll",
-      "dimensions3D": { "heightMeters": 1.72, "radiusMeters": 0.42, "reachMeters": 1.85 },
+      "dimensions3D": { "heightMeters": 1.68, "radiusMeters": 0.42, "reachMeters": 1.85 },
       "movement3D": { "walkSpeed": 6.4, "sprintSpeed": 8.4, "jumpVelocity": 9.8, "gravity": 26.0, "turnSpeedDeg": 720 },
       "stats": { "hp": 120, "atk": 16, "spd": 9, "mag": 8, "specialMax": 100 },
       "palette": { "primary": "#c75b3f", "secondary": "#3e6b48", "accent": "#43d9f0", "skin": "#f2cdb4", "weapon": "#e7eef7", "hair": "#b83b28", "trim": "#f0c850" },
@@ -32,7 +32,7 @@
         "conceptArt": "Assets/Art/ConceptArt/Gracev2vis.png",
         "glbPath": "models/grace.glb",
         "tripoPrompt": "Stylized cel-shaded anime fantasy female acrobat bard, red hair with rainbow tips, white off-shoulder blouse, brown leather corset, moss green pants, boots, rapier sword at hip, lute strapped to back, A-pose, game-ready 3D character, clean silhouette, neutral lighting",
-        "targetHeightMeters": 1.72
+        "targetHeightMeters": 1.68
       },
       "subclasses": [
         { "name": "Acrobacia Circense", "focus": "Piruetas aéreas, esquivas estendidas e combos elásticos" },
@@ -168,7 +168,7 @@
       "weapon": "Machado Ichimalia (Lâmina de Raios Ciano)",
       "motivation": "Sabedoria bruta e sincera; catalisador da raiva que propõe revidar contra o Czar.",
       "defenseType": "guard_parry",
-      "dimensions3D": { "heightMeters": 2.15, "radiusMeters": 0.62, "reachMeters": 2.45 },
+      "dimensions3D": { "heightMeters": 2.2, "radiusMeters": 0.64, "reachMeters": 2.5 },
       "movement3D": { "walkSpeed": 5.0, "sprintSpeed": 6.6, "jumpVelocity": 8.9, "gravity": 28.0, "turnSpeedDeg": 500 },
       "stats": { "hp": 180, "atk": 24, "spd": 6, "mag": 3, "specialMax": 100 },
       "palette": { "primary": "#727b7e", "secondary": "#6e472d", "accent": "#2fe0ff", "skin": "#798386", "weapon": "#43f0ff", "hair": "#2a2320", "trim": "#24b6b8" },
@@ -176,7 +176,7 @@
         "conceptArt": "Assets/Art/ConceptArt/BarbarofCS.png",
         "glbPath": "models/barbarof.glb",
         "tripoPrompt": "Stylized cel-shaded fantasy colossal half-orc barbarian, grey skin with light vitiligo patches, dreadlocks with turquoise beads, brown bear pelt mantle with bear head on shoulder, wielding giant glowing cyan lightning battleaxe, A-pose, game-ready 3D character, clean silhouette",
-        "targetHeightMeters": 2.15
+        "targetHeightMeters": 2.2
       },
       "subclasses": [
         { "name": "Fúria de Ichimalia", "focus": "Golpes pesados imparáveis e arcos elétricos em área" },
@@ -311,9 +311,9 @@
       "visualTraits": "Cabelos lilás-púrpura com mechas ciano na franja, cavanhaque, capa negra estrelada com constelações, túnica azul real, medalhão planetário e cajado de galáxia.",
       "weapon": "Cajado da Galáxia & Grimório do Cordexário",
       "defenseType": "arcane_shield",
-      "dimensions3D": { "heightMeters": 1.82, "radiusMeters": 0.45, "reachMeters": 2.8 },
+      "dimensions3D": { "heightMeters": 1.72, "radiusMeters": 0.44, "reachMeters": 2.8 },
       "stats": { "hp": 100, "atk": 14, "spd": 7, "mag": 10, "specialMax": 100 },
-      "tripo": { "conceptArt": "Assets/Art/ConceptArt/CedricoCS.png", "glbPath": "models/cedrico.glb", "targetHeightMeters": 1.82 }
+      "tripo": { "conceptArt": "Assets/Art/ConceptArt/CedricoCS.png", "glbPath": "models/cedrico.glb", "targetHeightMeters": 1.72 }
     },
     {
       "id": "bendigo",
@@ -333,9 +333,9 @@
         "description": "Espectro pirata de chamas azuis com caveira de corvo e chapéu tricórnio invocado para combos em dupla."
       },
       "defenseType": "guard_parry",
-      "dimensions3D": { "heightMeters": 2.08, "radiusMeters": 0.58, "reachMeters": 2.65 },
+      "dimensions3D": { "heightMeters": 2.1, "radiusMeters": 0.6, "reachMeters": 2.65 },
       "stats": { "hp": 165, "atk": 20, "spd": 7, "mag": 5, "specialMax": 100 },
-      "tripo": { "conceptArt": "Assets/Art/ConceptArt/BendigoCS.png", "glbPath": "models/bendigo.glb", "targetHeightMeters": 2.08 }
+      "tripo": { "conceptArt": "Assets/Art/ConceptArt/BendigoCS.png", "glbPath": "models/bendigo.glb", "targetHeightMeters": 2.1 }
     },
     {
       "id": "slibibi",
@@ -371,9 +371,9 @@
         "trigger": "Escolher pegar e equipar a Coroa Obsidiana de Ravena após a Fase 4D."
       },
       "defenseType": "guard_parry",
-      "dimensions3D": { "heightMeters": 1.88, "radiusMeters": 0.52, "reachMeters": 2.35 },
+      "dimensions3D": { "heightMeters": 1.82, "radiusMeters": 0.52, "reachMeters": 2.35 },
       "stats": { "hp": 175, "atk": 17, "spd": 5, "mag": 8, "specialMax": 100 },
-      "tripo": { "conceptArt": "Assets/Art/ConceptArt/R4ID3NCS.png", "glbPath": "models/r4.glb", "targetHeightMeters": 1.88 }
+      "tripo": { "conceptArt": "Assets/Art/ConceptArt/R4ID3NCS.png", "glbPath": "models/r4.glb", "targetHeightMeters": 1.82 }
     }
   ],
   "expansionHeroes": [

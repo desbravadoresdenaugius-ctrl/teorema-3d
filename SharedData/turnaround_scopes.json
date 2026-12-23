@@ -12,12 +12,11 @@
     {
       "id": "barbarof",
       "name": "Barbarof",
-      "heightMeters": 2.15,
-      "radiusMeters": 0.62,
+      "heightMeters": 2.2,
+      "radiusMeters": 0.64,
       "headProportions": 6.5,
       "conceptArt": "Assets/Art/ConceptArt/BarbarofCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Barbarof_4view.png",
-      "outputProps": "Assets/Art/Turnarounds3D/Barbarof_props.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Barbarof_4view_and_props.jpg",
       "keyLandmarks": {
         "front": ["grey skin with asymmetric vitiligo", "dreadlocks with turquoise beads", "bear pelt mantle with bear head on left shoulder", "runic leather belt", "heavy boots"],
         "back": ["full bear pelt cape silhouette", "back dreadlocks", "rear belt and muscular calves"],
@@ -29,12 +28,11 @@
     {
       "id": "cedrico",
       "name": "Cédrico Galeanor",
-      "heightMeters": 1.82,
-      "radiusMeters": 0.45,
+      "heightMeters": 1.72,
+      "radiusMeters": 0.44,
       "headProportions": 7.0,
       "conceptArt": "Assets/Art/ConceptArt/CedricoCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view.png",
-      "outputProps": "Assets/Art/Turnarounds3D/Cedrico_props.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view_and_props.jpg",
       "keyLandmarks": {
         "front": ["lilac hair with cyan bangs", "goatee", "royal blue tunic", "planetary medallion", "arcane belt pouches"],
         "back": ["lilac hair back cut", "royal blue tunic seam", "rear belt"],
@@ -46,12 +44,11 @@
     {
       "id": "bendigo",
       "name": "Bendigo",
-      "heightMeters": 2.08,
-      "radiusMeters": 0.58,
+      "heightMeters": 2.1,
+      "radiusMeters": 0.6,
       "headProportions": 6.0,
       "conceptArt": "Assets/Art/ConceptArt/BendigoCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Bendigo_4view.png",
-      "outputProps": "Assets/Art/Turnarounds3D/Bendigo_props.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Bendigo_4view_and_props.jpg",
       "keyLandmarks": {
         "front": ["purple bugbear fur", "white beard", "red bandana", "steel pauldron on left shoulder", "crimson gold-trimmed pirate coat", "blue-flame lantern on right hip"],
         "back": ["crimson pirate coat tail and collar", "purple fur nape", "rear belt"],
@@ -67,8 +64,7 @@
       "radiusMeters": 0.36,
       "headProportions": 4.5,
       "conceptArt": "Assets/Art/ConceptArt/SlibibiV2.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view.png",
-      "outputProps": "Assets/Art/Turnarounds3D/Slibibi_props.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view_and_props.jpg",
       "keyLandmarks": {
         "front": ["vibrant orange frog skin with cobalt-blue and black spots", "conical straw kasa hat", "red ninja scarf", "navy gi over chainmail", "webbed frog hands/feet"],
         "back": ["kasa hat rear brim", "red scarf knot and tail", "navy gi back"],
@@ -80,12 +76,11 @@
     {
       "id": "r4",
       "name": "R4-ID3N",
-      "heightMeters": 1.88,
+      "heightMeters": 1.82,
       "radiusMeters": 0.52,
       "headProportions": 6.5,
       "conceptArt": "Assets/Art/ConceptArt/R4ID3NCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/R4_4view.png",
-      "outputProps": "Assets/Art/Turnarounds3D/R4_props.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/R4_4view_and_props.jpg",
       "keyLandmarks": {
         "front": ["carved ancient wood body", "exposed bronze gears", "glowing blue eyes", "steel breastplate with cyan Pietros rune", "riveted limb plates"],
         "back": ["rear bronze gear core and pistons", "carved wood lumbar plates", "articulated knee joints"],
