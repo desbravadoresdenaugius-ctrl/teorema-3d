@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "standard": {
     "projection": "orthographic_0pct_perspective",
-    "pose": "a_pose_35deg",
+    "pose": "t_pose_strict_90deg_horizontal_arms",
     "views": ["front_+Z", "back_-Z", "right_+X", "left_-X"],
     "groundPlaneY": 0.0,
-    "neutralBackground": "#E5E5E5",
+    "neutralBackground": "#E5E5E5_pure_solid_no_lines_no_grid_no_text",
     "individualCharacterAndItemSheets": true
   },
   "priorityHeroes": [

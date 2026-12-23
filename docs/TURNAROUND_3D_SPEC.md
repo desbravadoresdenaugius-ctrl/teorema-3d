@@ -9,13 +9,14 @@ Este documento define o padrão técnico oficial para criação das **pranchas d
 
 ## 1. Regras Globais de Câmera, Pose & Proporção
 
-1. **Projeção 100% Ortográfica (0% Perspectiva):**
+1. **Projeção 100% Ortográfica (0% Perspectiva) & Fundo 100% Sólido:**
    - Todas as 4 vistas devem estar alinhadas horizontalmente pela **linha do solo (`Y = 0.00 m`)**, topo da cabeça e linha dos ombros/quadril.
-   - Fundo sólido neutro (`#808080` ou `#D8D4CE`), sem sombras projetadas no chão, sem vinheta e sem iluminação dramática que esconda detalhes de modelagem.
-2. **Pose Padrão — A-Pose Limpa (30°–45° nos braços):**
-   - Braços abertos em **A-Pose** (~35° abaixo da horizontal) com palmas voltadas para dentro/baixo e dedos levemente relaxados (ou punhos neutros) para facilitar *skinning* e *auto-rig*.
-   - Pernas paralelas na largura dos ombros, pés retos apontando para frente (`+Z`).
-   - **Sem oclusão:** Armas, escudos, capas longas ou instrumentos nas costas **não devem cobrir o tronco nem os braços** nas vistas principais — devem ser modelados/desenhados em folha separada de *Props*.
+   - Fundo sólido **100% uniforme e limpo (`#E5E5E5`)**: **PROIBIDO** desenhar linhas horizontais de altura, grades, réguas, marcas de medida, texto ou rótulos na imagem (atrapalham o recorte e o envio ao Tripo). As alturas reais ficam registradas apenas em `SharedData/turnaround_scopes.json`.
+   - Sem sombras projetadas no chão, sem vinheta e sem iluminação dramática que esconda detalhes de modelagem.
+2. **Pose Padrão — T-Pose Estrita (Braços a 90° Horizontais):**
+   - Braços **100% esticados na horizontal (90° em relação ao tronco)** com palmas voltadas para baixo e dedos estendidos/neutros, facilitando *rigging*, *skinning* e separação limpa de membros sem oclusão.
+   - Pernas retas e paralelas na largura dos ombros, pés retos apontando para frente (`+Z`).
+   - **Sem oclusão:** Armas, escudos, capas longas, chapéus/capuzes ou mantos **não devem cobrir o tronco, cabeça nem os braços** nas vistas principais — devem ser gerados em folhas individuais separadas.
 3. **Escala Real em Metros (`SharedData/teorema3d_roster.json`):**
 
 | Herói | Raça / Classe | Altura (`Y`) | Raio Colisão | Porte / Proporção (Cabeças) |
