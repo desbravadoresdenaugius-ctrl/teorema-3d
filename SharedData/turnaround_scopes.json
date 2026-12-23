@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "standard": {
+    "projection": "orthographic_0pct_perspective",
+    "pose": "a_pose_35deg",
+    "views": ["front_+Z", "back_-Z", "right_+X", "left_-X"],
+    "groundPlaneY": 0.0,
+    "neutralBackground": "#808080",
+    "separatePropsSheet": true
+  },
+  "priorityHeroes": [
+    {
+      "id": "barbarof",
+      "name": "Barbarof",
+      "heightMeters": 2.15,
+      "radiusMeters": 0.62,
+      "headProportions": 6.5,
+      "conceptArt": "Assets/Art/ConceptArt/BarbarofCS.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Barbarof_4view.png",
+      "outputProps": "Assets/Art/Turnarounds3D/Barbarof_props.png",
+      "keyLandmarks": {
+        "front": ["grey skin with asymmetric vitiligo", "dreadlocks with turquoise beads", "bear pelt mantle with bear head on left shoulder", "runic leather belt", "heavy boots"],
+        "back": ["full bear pelt cape silhouette", "back dreadlocks", "rear belt and muscular calves"],
+        "right": ["exposed right shoulder vitiligo", "leather bracer", "deep chest profile"],
+        "left": ["bear head silhouette on left shoulder", "forearm guard"]
+      },
+      "props": ["Machado Elétrico Ichimalia"]
+    },
+    {
+      "id": "cedrico",
+      "name": "Cédrico Galeanor",
+      "heightMeters": 1.82,
+      "radiusMeters": 0.45,
+      "headProportions": 7.0,
+      "conceptArt": "Assets/Art/ConceptArt/CedricoCS.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view.png",
+      "outputProps": "Assets/Art/Turnarounds3D/Cedrico_props.png",
+      "keyLandmarks": {
+        "front": ["lilac hair with cyan bangs", "goatee", "royal blue tunic", "planetary medallion", "arcane belt pouches"],
+        "back": ["lilac hair back cut", "royal blue tunic seam", "rear belt"],
+        "right": ["sharp facial profile", "knee-length tunic hem", "fitted cuffs"],
+        "left": ["symmetric tunic profile", "tall boots"]
+      },
+      "props": ["Capa Negra Estrelada", "Cajado da Galáxia", "Grimório do Cordexário"]
+    },
+    {
+      "id": "bendigo",
+      "name": "Bendigo",
+      "heightMeters": 2.08,
+      "radiusMeters": 0.58,
+      "headProportions": 6.0,
+      "conceptArt": "Assets/Art/ConceptArt/BendigoCS.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Bendigo_4view.png",
+      "outputProps": "Assets/Art/Turnarounds3D/Bendigo_props.png",
+      "keyLandmarks": {
+        "front": ["purple bugbear fur", "white beard", "red bandana", "steel pauldron on left shoulder", "crimson gold-trimmed pirate coat", "blue-flame lantern on right hip"],
+        "back": ["crimson pirate coat tail and collar", "purple fur nape", "rear belt"],
+        "right": ["Balthazar blue-flame lantern on belt", "long bugbear arm reach"],
+        "left": ["steel pauldron silhouette", "slightly hunched bugbear posture"]
+      },
+      "props": ["Glaive Vulcânica de Obsidiana", "Lanterna de Balthazar"]
+    },
+    {
+      "id": "slibibi",
+      "name": "Slibibi",
+      "heightMeters": 1.24,
+      "radiusMeters": 0.36,
+      "headProportions": 4.5,
+      "conceptArt": "Assets/Art/ConceptArt/SlibibiV2.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view.png",
+      "outputProps": "Assets/Art/Turnarounds3D/Slibibi_props.png",
+      "keyLandmarks": {
+        "front": ["vibrant orange frog skin with cobalt-blue and black spots", "conical straw kasa hat", "red ninja scarf", "navy gi over chainmail", "webbed frog hands/feet"],
+        "back": ["kasa hat rear brim", "red scarf knot and tail", "navy gi back"],
+        "right": ["wide frog head under kasa", "flowing red scarf tail", "agile stance with flat feet at Y=0"],
+        "left": ["symmetric agile profile", "spot pattern"]
+      },
+      "props": ["Kusarigama (foice + corrente)"]
+    },
+    {
+      "id": "r4",
+      "name": "R4-ID3N",
+      "heightMeters": 1.88,
+      "radiusMeters": 0.52,
+      "headProportions": 6.5,
+      "conceptArt": "Assets/Art/ConceptArt/R4ID3NCS.png",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/R4_4view.png",
+      "outputProps": "Assets/Art/Turnarounds3D/R4_props.png",
+      "keyLandmarks": {
+        "front": ["carved ancient wood body", "exposed bronze gears", "glowing blue eyes", "steel breastplate with cyan Pietros rune", "riveted limb plates"],
+        "back": ["rear bronze gear core and pistons", "carved wood lumbar plates", "articulated knee joints"],
+        "right": ["steel breastplate thickness", "cylindrical mechanical shoulder/elbow joints"],
+        "left": ["symmetric mechanical profile", "clean head silhouette"]
+      },
+      "props": ["Martelo de Guerra de Synchristal Elétrico"]
+    }
+  ]
+}
