@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "standard": {
     "projection": "orthographic_0pct_perspective",
     "pose": "a_pose_35deg",
     "views": ["front_+Z", "back_-Z", "right_+X", "left_-X"],
     "groundPlaneY": 0.0,
-    "neutralBackground": "#808080",
-    "separatePropsSheet": true
+    "neutralBackground": "#E5E5E5",
+    "individualCharacterAndItemSheets": true
   },
   "priorityHeroes": [
     {
@@ -16,14 +16,17 @@
       "radiusMeters": 0.64,
       "headProportions": 6.5,
       "conceptArt": "Assets/Art/ConceptArt/BarbarofCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Barbarof_4view_and_props.jpg",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Barbarof_4view.jpg",
+      "itemSheets": [
+        { "name": "Manto de Urso (Capuz)", "file": "Assets/Art/Turnarounds3D/Barbarof_item_bear_mantle.jpg" },
+        { "name": "Machado Elétrico Ichimalia", "file": "Assets/Art/Turnarounds3D/Barbarof_item_ichimalia.jpg" }
+      ],
       "keyLandmarks": {
-        "front": ["grey skin with asymmetric vitiligo", "dreadlocks with turquoise beads", "bear pelt mantle with bear head on left shoulder", "runic leather belt", "heavy boots"],
-        "back": ["full bear pelt cape silhouette", "back dreadlocks", "rear belt and muscular calves"],
-        "right": ["exposed right shoulder vitiligo", "leather bracer", "deep chest profile"],
-        "left": ["bear head silhouette on left shoulder", "forearm guard"]
-      },
-      "props": ["Machado Elétrico Ichimalia"]
+        "front": ["grey skin with asymmetric vitiligo", "dreadlocks with turquoise ties", "plain tan henley shirt (no bear pelt)", "patched brown trousers (no runic belt)", "fur-trimmed boots"],
+        "back": ["full dreadlock back cut", "tan shirt back", "patched trousers and fur-trimmed boots"],
+        "right": ["exposed forearms with vitiligo", "clean A-pose profile"],
+        "left": ["symmetric profile with vitiligo"]
+      }
     },
     {
       "id": "cedrico",
@@ -32,14 +35,18 @@
       "radiusMeters": 0.44,
       "headProportions": 7.0,
       "conceptArt": "Assets/Art/ConceptArt/CedricoCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view_and_props.jpg",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view.jpg",
+      "itemSheets": [
+        { "name": "Cajado da Galáxia", "file": "Assets/Art/Turnarounds3D/Cedrico_item_staff.jpg" },
+        { "name": "Capa Negra Estrelada", "file": "Assets/Art/Turnarounds3D/Cedrico_item_cape.jpg" },
+        { "name": "Grimório do Cordexário", "file": "Assets/Art/Turnarounds3D/Cedrico_item_grimoire.jpg" }
+      ],
       "keyLandmarks": {
         "front": ["lilac hair with cyan bangs", "goatee", "royal blue tunic", "planetary medallion", "arcane belt pouches"],
         "back": ["lilac hair back cut", "royal blue tunic seam", "rear belt"],
         "right": ["sharp facial profile", "knee-length tunic hem", "fitted cuffs"],
         "left": ["symmetric tunic profile", "tall boots"]
-      },
-      "props": ["Capa Negra Estrelada", "Cajado da Galáxia", "Grimório do Cordexário"]
+      }
     },
     {
       "id": "bendigo",
@@ -48,14 +55,17 @@
       "radiusMeters": 0.6,
       "headProportions": 6.0,
       "conceptArt": "Assets/Art/ConceptArt/BendigoCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Bendigo_4view_and_props.jpg",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Bendigo_4view.jpg",
+      "itemSheets": [
+        { "name": "Glaive Vulcânica de Obsidiana", "file": "Assets/Art/Turnarounds3D/Bendigo_item_glaive.jpg" },
+        { "name": "Lanterna de Balthazar", "file": "Assets/Art/Turnarounds3D/Bendigo_item_lantern.jpg" }
+      ],
       "keyLandmarks": {
-        "front": ["purple bugbear fur", "white beard", "red bandana", "steel pauldron on left shoulder", "crimson gold-trimmed pirate coat", "blue-flame lantern on right hip"],
+        "front": ["purple bugbear fur", "white beard", "red bandana", "steel pauldron on right shoulder", "crimson gold-trimmed pirate coat", "arms 1/6 longer reaching mid-thigh/knee"],
         "back": ["crimson pirate coat tail and collar", "purple fur nape", "rear belt"],
-        "right": ["Balthazar blue-flame lantern on belt", "long bugbear arm reach"],
-        "left": ["steel pauldron silhouette", "slightly hunched bugbear posture"]
-      },
-      "props": ["Glaive Vulcânica de Obsidiana", "Lanterna de Balthazar"]
+        "right": ["steel pauldron profile", "long bugbear arm reach (1/6 longer)"],
+        "left": ["clean left shoulder", "long bugbear arm reach (1/6 longer)"]
+      }
     },
     {
       "id": "slibibi",
@@ -64,14 +74,16 @@
       "radiusMeters": 0.36,
       "headProportions": 4.5,
       "conceptArt": "Assets/Art/ConceptArt/SlibibiV2.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view_and_props.jpg",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/Slibibi_4view.jpg",
+      "itemSheets": [
+        { "name": "Kusarigama", "file": "Assets/Art/Turnarounds3D/Slibibi_item_kusarigama.jpg" }
+      ],
       "keyLandmarks": {
         "front": ["vibrant orange frog skin with cobalt-blue and black spots", "conical straw kasa hat", "red ninja scarf", "navy gi over chainmail", "webbed frog hands/feet"],
         "back": ["kasa hat rear brim", "red scarf knot and tail", "navy gi back"],
         "right": ["wide frog head under kasa", "flowing red scarf tail", "agile stance with flat feet at Y=0"],
         "left": ["symmetric agile profile", "spot pattern"]
-      },
-      "props": ["Kusarigama (foice + corrente)"]
+      }
     },
     {
       "id": "r4",
@@ -80,14 +92,16 @@
       "radiusMeters": 0.52,
       "headProportions": 6.5,
       "conceptArt": "Assets/Art/ConceptArt/R4ID3NCS.png",
-      "outputTurnaround": "Assets/Art/Turnarounds3D/R4_4view_and_props.jpg",
+      "outputTurnaround": "Assets/Art/Turnarounds3D/R4_4view.jpg",
+      "itemSheets": [
+        { "name": "Martelo de Guerra de Synchristal Elétrico", "file": "Assets/Art/Turnarounds3D/R4_item_warhammer.jpg" }
+      ],
       "keyLandmarks": {
-        "front": ["carved ancient wood body", "exposed bronze gears", "glowing blue eyes", "steel breastplate with cyan Pietros rune", "riveted limb plates"],
-        "back": ["rear bronze gear core and pistons", "carved wood lumbar plates", "articulated knee joints"],
-        "right": ["steel breastplate thickness", "cylindrical mechanical shoulder/elbow joints"],
-        "left": ["symmetric mechanical profile", "clean head silhouette"]
-      },
-      "props": ["Martelo de Guerra de Synchristal Elétrico"]
+        "front": ["carved ancient wood body (pure wood forearms & shins, NO bracers/greaves)", "exposed bronze gears at elbows and knees", "glowing cyan eyes", "steel breastplate & pauldrons with cyan Pietros rune"],
+        "back": ["steel upper backplate", "carved wood torso/legs", "exposed bronze gears at elbows and knees"],
+        "right": ["pure wood forearm & shin profile", "bronze elbow/knee gears"],
+        "left": ["symmetric mechanical profile", "pure wood forearm & shin profile"]
+      }
     }
   ]
 }
