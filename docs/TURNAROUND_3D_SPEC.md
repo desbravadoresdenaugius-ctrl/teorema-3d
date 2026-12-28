@@ -44,7 +44,7 @@ Este documento define o padrão técnico oficial para criação das **pranchas d
 - **Frente (`+Z`):** Cabelos lilás-púrpura com mechas ciano na franja, cavanhaque fino; túnica azul real com gola estruturada e **medalhão planetário** no peito; cinto com bolsas arcanas; botas altas. *(Sem a capa cobrindo os braços na A-Pose base).*
 - **Costas (`-Z`):** Corte traseiro dos cabelos lilás, costura central da túnica azul real e cinturão traseiro.
 - **Perfil Direito (`+X`) & Perfil Esquerdo (`-X`):** Nariz/cavanhaque bem definidos, caimento da túnica na altura dos joelhos, alinhamento da coluna e punhos com mangas ajustadas.
-- **Props Separados:** **Capa Negra Estrelada** (aberta em T/A para não colidir com braços), **Cajado da Galáxia** (haste + topo orbital) e **Grimório do Cordexário**.
+- **Props Separados:** **Capa Negra Estrelada** (folha individual com Frente, Costas e **visões laterais cortadas ao meio / cutaway** ao longo da linha central, expondo a parte interna sem oclusão entre os lados), **Cajado da Galáxia** e **Grimório do Cordexário**.
 
 ### 3) Bendigo (`2.08 m` — Guerreiro Espectral)
 - **Arte Conceitual Base:** `Assets/Art/ConceptArt/BendigoCS.png`

@@ -38,11 +38,11 @@
       "outputTurnaround": "Assets/Art/Turnarounds3D/Cedrico_4view.jpg",
       "itemSheets": [
         { "name": "Cajado da Galáxia", "file": "Assets/Art/Turnarounds3D/Cedrico_item_staff.jpg" },
-        { "name": "Capa Negra Estrelada", "file": "Assets/Art/Turnarounds3D/Cedrico_item_cape.jpg" },
+        { "name": "Capa Negra Estrelada (visões laterais cortadas ao meio / cutaway)", "file": "Assets/Art/Turnarounds3D/Cedrico_item_cape.jpg" },
         { "name": "Grimório do Cordexário", "file": "Assets/Art/Turnarounds3D/Cedrico_item_grimoire.jpg" }
       ],
       "keyLandmarks": {
-        "front": ["lilac hair with cyan bangs", "goatee", "royal blue tunic", "planetary medallion", "arcane belt pouches"],
+        "front": ["lilac hair with cyan bangs", "goatee", "royal blue tunic", "planetary medallion", "arcane belt pouch", "full adult arm span equal to height in T-Pose"],
         "back": ["lilac hair back cut", "royal blue tunic seam", "rear belt"],
         "right": ["sharp facial profile", "knee-length tunic hem", "fitted cuffs"],
         "left": ["symmetric tunic profile", "tall boots"]
